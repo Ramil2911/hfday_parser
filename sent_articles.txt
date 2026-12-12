@@ -6264,3 +6264,6 @@ https://huggingface.co/papers/2612.16034
 https://huggingface.co/papers/2612.13611
 https://huggingface.co/papers/2612.16118
 https://huggingface.co/papers/2612.15277
+https://huggingface.co/papers/2612.08451
+https://huggingface.co/papers/2612.14114
+https://huggingface.co/papers/2612.09231
