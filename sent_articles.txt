@@ -6445,3 +6445,13 @@ https://huggingface.co/papers/2612.09152
 https://huggingface.co/papers/2612.14378
 https://huggingface.co/papers/2612.23820
 https://huggingface.co/papers/2612.24627
+https://huggingface.co/papers/2612.25628
+https://huggingface.co/papers/2612.29445
+https://huggingface.co/papers/2612.28290
+https://huggingface.co/papers/2612.29393
+https://huggingface.co/papers/2612.28528
+https://huggingface.co/papers/2612.29367
+https://huggingface.co/papers/2612.22924
+https://huggingface.co/papers/2612.27739
+https://huggingface.co/papers/2612.28106
+https://huggingface.co/papers/2612.23707
