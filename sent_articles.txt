@@ -6597,3 +6597,5 @@ https://huggingface.co/papers/2612.34295
 https://huggingface.co/papers/2612.34280
 https://huggingface.co/papers/2612.41084
 https://huggingface.co/papers/2612.37025
+https://huggingface.co/papers/2507.14503
+https://huggingface.co/papers/2612.41052
