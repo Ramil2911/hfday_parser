@@ -6716,3 +6716,16 @@ https://huggingface.co/papers/2612.44926
 https://huggingface.co/papers/2612.46857
 https://huggingface.co/papers/2612.46094
 https://huggingface.co/papers/2612.47762
+https://huggingface.co/papers/2612.51192
+https://huggingface.co/papers/2612.44359
+https://huggingface.co/papers/2612.47935
+https://huggingface.co/papers/2612.49296
+https://huggingface.co/papers/2612.48314
+https://huggingface.co/papers/2612.43762
+https://huggingface.co/papers/2612.51119
+https://huggingface.co/papers/2612.47860
+https://huggingface.co/papers/2612.50249
+https://huggingface.co/papers/2612.47348
+https://huggingface.co/papers/2609.37656
+https://huggingface.co/papers/2612.49350
+https://huggingface.co/papers/2612.49429
